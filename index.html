@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A premium cinematic anime storytelling experience.">
+  <meta name="theme-color" content="#000000">
+  <title>Anime | Cinematic Storytelling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <!-- Preload overlay -->
+  <div id="loader" class="loader" aria-live="polite" aria-busy="true">
+    <div class="loader__inner">
+      <p class="loader__label">Loading sequence</p>
+      <div class="loader__bar">
+        <div class="loader__fill" id="loader-fill"></div>
+      </div>
+      <p class="loader__percent" id="loader-percent">0%</p>
+    </div>
+  </div>
+
+  <!-- Desktop cursor glow -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Floating glass navigation (visible after landing) -->
+  <header class="nav" id="nav" aria-label="Site navigation">
+    <nav class="nav__bar glass-nav">
+      <a href="#landing" class="nav__logo" aria-label="Home">ANIME</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#section-1" class="nav__link" data-section="section-1">Lovers</a></li>
+        <li><a href="#section-2" class="nav__link" data-section="section-2">Trending</a></li>
+        <li><a href="#section-3" class="nav__link" data-section="section-3">Pricing</a></li>
+        <li><a href="#section-4" class="nav__link" data-section="section-4">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Landing: scroll-driven canvas sequence only -->
+  <section id="landing" class="landing" aria-label="Opening animation">
+    <canvas id="sequence-canvas" aria-hidden="true"></canvas>
+  </section>
+
+  <!-- Content sections -->
+  <main id="content" class="content">
+
+    <!-- Section 1: Anime Lovers -->
+    <section class="section section--1" id="section-1" aria-labelledby="title-1">
+      <div class="section__bg" data-bg="images/image1.jpg" role="img" aria-label="Anime lovers background"></div>
+      <div class="section__overlay"></div>
+      <div class="section__ambient"></div>
+      <div class="section__noise" aria-hidden="true"></div>
+      <div class="section__inner">
+        <article class="glass-panel glass-panel--hero reveal">
+          <span class="glass-panel__eyebrow">Welcome</span>
+          <h2 class="section__title" id="title-1">FOR ANIME LOVERS</h2>
+          <p class="section__subtitle">
+            A platform built for every anime fan.
+            Explore legendary stories, iconic heroes,
+            and unforgettable adventures.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Trending Anime -->
+    <section class="section section--2" id="section-2" aria-labelledby="title-2">
+      <div class="section__bg" data-bg="images/image2.jpg" role="img" aria-label="Trending anime background"></div>
+      <div class="section__overlay section__overlay--heavy"></div>
+      <div class="section__ambient"></div>
+      <div class="section__noise" aria-hidden="true"></div>
+      <div class="section__inner section__inner--wide">
+        <header class="section__header reveal">
+          <span class="glass-panel__eyebrow">Curated picks</span>
+          <h2 class="section__title" id="title-2">TRENDING ANIME</h2>
+        </header>
+
+        <div class="cards-track" id="cards-track">
+          <div class="cards">
+            <article class="card glass-card reveal-card" tabindex="0">
+              <div class="card__glow" aria-hidden="true"></div>
+              <div class="card__header">
+                <h3 class="card__title">Dragon Ball</h3>
+                <span class="card__rating" aria-label="Rating 8.7 out of 10">★ 8.7</span>
+              </div>
+              <p class="card__genre">Action · Adventure</p>
+              <p class="card__desc">The legend that started it all.</p>
+            </article>
+            <article class="card glass-card reveal-card" tabindex="0">
+              <div class="card__glow" aria-hidden="true"></div>
+              <div class="card__header">
+                <h3 class="card__title">One Piece</h3>
+                <span class="card__rating" aria-label="Rating 9.0 out of 10">★ 9.0</span>
+              </div>
+              <p class="card__genre">Adventure · Fantasy</p>
+              <p class="card__desc">The greatest adventure on the seas.</p>
+            </article>
+            <article class="card glass-card reveal-card" tabindex="0">
+              <div class="card__glow" aria-hidden="true"></div>
+              <div class="card__header">
+                <h3 class="card__title">Demon Slayer</h3>
+                <span class="card__rating" aria-label="Rating 8.9 out of 10">★ 8.9</span>
+              </div>
+              <p class="card__genre">Action · Supernatural</p>
+              <p class="card__desc">Breath-taking battles and brotherhood.</p>
+            </article>
+            <article class="card glass-card reveal-card" tabindex="0">
+              <div class="card__glow" aria-hidden="true"></div>
+              <div class="card__header">
+                <h3 class="card__title">Jujutsu Kaisen</h3>
+                <span class="card__rating" aria-label="Rating 8.8 out of 10">★ 8.8</span>
+              </div>
+              <p class="card__genre">Action · Dark Fantasy</p>
+              <p class="card__desc">Dark sorcery meets raw power.</p>
+            </article>
+            <article class="card glass-card reveal-card" tabindex="0">
+              <div class="card__glow" aria-hidden="true"></div>
+              <div class="card__header">
+                <h3 class="card__title">Solo Leveling</h3>
+                <span class="card__rating" aria-label="Rating 9.1 out of 10">★ 9.1</span>
+              </div>
+              <p class="card__genre">Action · Fantasy</p>
+              <p class="card__desc">From weakest to unstoppable.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Pricing -->
+    <section class="section section--3" id="section-3" aria-labelledby="title-3">
+      <div class="section__bg" data-bg="images/image3.jpg" role="img" aria-label="Pricing background"></div>
+      <div class="section__overlay"></div>
+      <div class="section__ambient"></div>
+      <div class="section__noise" aria-hidden="true"></div>
+      <div class="section__inner">
+        <article class="glass-panel glass-panel--pricing pricing-card reveal" id="pricing-card">
+          <div class="pricing-card__glow" aria-hidden="true"></div>
+          <span class="glass-panel__eyebrow">Premium package</span>
+          <h2 class="section__title section__title--sm" id="title-3">BUILD YOUR ANIME WEBSITE</h2>
+          <p class="price reveal-price" id="price"><span class="price__currency">₹</span>20,000</p>
+          <ul class="features" aria-label="Included features">
+            <li class="feature reveal-feature">
+              <span class="feature__check" aria-hidden="true"></span>
+              Modern Design
+            </li>
+            <li class="feature reveal-feature">
+              <span class="feature__check" aria-hidden="true"></span>
+              Scroll Animations
+            </li>
+            <li class="feature reveal-feature">
+              <span class="feature__check" aria-hidden="true"></span>
+              Mobile Responsive
+            </li>
+            <li class="feature reveal-feature">
+              <span class="feature__check" aria-hidden="true"></span>
+              High Performance
+            </li>
+          </ul>
+          <a href="#section-4" class="btn-glow btn-glow--magnetic" id="pricing-cta">Get Started</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Contact -->
+    <section class="section section--4" id="section-4" aria-labelledby="title-4">
+      <div class="section__bg" data-bg="images/image4.jpg" role="img" aria-label="Contact background"></div>
+      <div class="section__overlay"></div>
+      <div class="section__ambient"></div>
+      <div class="section__noise" aria-hidden="true"></div>
+      <canvas class="particles-canvas" id="particles-canvas" aria-hidden="true"></canvas>
+      <div class="section__inner">
+        <article class="glass-panel glass-panel--contact reveal">
+          <span class="glass-panel__eyebrow">Let's connect</span>
+          <h2 class="section__title section__title--sm" id="title-4">CONTACT</h2>
+          <p class="section__subtitle">Let's create something legendary together.</p>
+          <a href="mailto:hello@anime.studio" class="btn-glow btn-glow--magnetic" id="cta-btn">Get Started</a>
+        </article>
+
+        <footer class="site-footer reveal">
+          <p class="site-footer__copy">&copy; 2026 Anime Studio. Crafted with passion.</p>
+          <ul class="site-footer__social" aria-label="Social links">
+            <li>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><path d="M9.75 15.02l6.5-3.02-6.5-3.02v6.04z" fill="currentColor"/></svg>
+              </a>
+            </li>
+          </ul>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
